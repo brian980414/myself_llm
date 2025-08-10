@@ -1,0 +1,32 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Entornos virtuales =====
+.venv/
+env/
+venv/
+
+# ===== Configuración local =====
+.vscode/
+.idea/
+requierements.txt
+
+# ===== Archivos de entorno y credenciales =====
+.env
+*.env
+
+# ===== Datos y modelos locales =====
+chroma_db/
+data_source.txt
+*.sqlite3
+*.db
+
+# ===== Archivos de sistema =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
